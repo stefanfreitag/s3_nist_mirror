@@ -4,6 +4,8 @@
 
 ### NistMirrorStack <a name="NistMirrorStack" id="s3_nist_mirror.NistMirrorStack"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.ITaggable
+
 #### Initializers <a name="Initializers" id="s3_nist_mirror.NistMirrorStack.Initializer"></a>
 
 ```typescript
